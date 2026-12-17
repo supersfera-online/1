@@ -9,7 +9,7 @@ Planner source: [SupersphereEngine MCP Server](https://github.com/supersfera-onl
 
 ## Results
 
-All numbers come from `data/summary_fair.json`. "Found moves" counts plan moves and excludes the final service step (`done_at_...`) that some encodings use. "Plan time" is the wall-clock time of the `supersphere_plan` call.
+All numbers come from `data/summary_fair.json`. "Plan time" is the wall-clock time of the `supersphere_plan` call.
 
 | Task | States | Transitions | Found moves | Known minimum | Plan time (s) |
 |---|---:|---:|---:|---:|---:|
@@ -29,6 +29,8 @@ All numbers come from `data/summary_fair.json`. "Found moves" counts plan moves 
 | 8-puzzle, easy instance | 181,440 | 483,840 | 2 | 2 (BFS) | 7.844 |
 | 8-puzzle, hardest instance `867254301` | 181,440 | 483,840 | 31 | 31 | 5824.897 |
 | Bridge and torch | 30 | 112 | 5 crossings | 5 crossings | 0.870 |
+
+**Move-count convention:** "Found moves" includes only domain moves and excludes synthetic final service steps such as `done_at_...` used by the Water Jugs, Monkey and Bananas, and Bridge and Torch encodings.
 
 In all 16 tasks the returned plan is a legal chain of moves that ends in a goal state, and its move count equals the minimum found by breadth-first search (BFS) after the run.
 
