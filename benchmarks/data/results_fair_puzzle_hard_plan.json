@@ -1,0 +1,136 @@
+[
+ {
+  "label": "puzzle_hard_plan",
+  "tool": "supersphere_plan",
+  "result": {
+   "status": "success",
+   "steps": [
+    {
+     "era": 1,
+     "action": "U_from_867254301"
+    },
+    {
+     "era": 2,
+     "action": "U_from_867204351"
+    },
+    {
+     "era": 3,
+     "action": "R_from_807264351"
+    },
+    {
+     "era": 4,
+     "action": "D_from_870264351"
+    },
+    {
+     "era": 5,
+     "action": "L_from_874260351"
+    },
+    {
+     "era": 6,
+     "action": "L_from_874206351"
+    },
+    {
+     "era": 7,
+     "action": "D_from_874026351"
+    },
+    {
+     "era": 8,
+     "action": "R_from_874326051"
+    },
+    {
+     "era": 9,
+     "action": "R_from_874326501"
+    },
+    {
+     "era": 10,
+     "action": "U_from_874326510"
+    },
+    {
+     "era": 11,
+     "action": "L_from_874320516"
+    },
+    {
+     "era": 12,
+     "action": "L_from_874302516"
+    },
+    {
+     "era": 13,
+     "action": "U_from_874032516"
+    },
+    {
+     "era": 14,
+     "action": "R_from_074832516"
+    },
+    {
+     "era": 15,
+     "action": "R_from_704832516"
+    },
+    {
+     "era": 16,
+     "action": "D_from_740832516"
+    },
+    {
+     "era": 17,
+     "action": "L_from_742830516"
+    },
+    {
+     "era": 18,
+     "action": "D_from_742803516"
+    },
+    {
+     "era": 19,
+     "action": "L_from_742813506"
+    },
+    {
+     "era": 20,
+     "action": "U_from_742813056"
+    },
+    {
+     "era": 21,
+     "action": "U_from_742013856"
+    },
+    {
+     "era": 22,
+     "action": "R_from_042713856"
+    },
+    {
+     "era": 23,
+     "action": "D_from_402713856"
+    },
+    {
+     "era": 24,
+     "action": "D_from_412703856"
+    },
+    {
+     "era": 25,
+     "action": "L_from_412753806"
+    },
+    {
+     "era": 26,
+     "action": "U_from_412753086"
+    },
+    {
+     "era": 27,
+     "action": "U_from_412053786"
+    },
+    {
+     "era": 28,
+     "action": "R_from_012453786"
+    },
+    {
+     "era": 29,
+     "action": "R_from_102453786"
+    },
+    {
+     "era": 30,
+     "action": "D_from_120453786"
+    },
+    {
+     "era": 31,
+     "action": "D_from_123450786"
+    }
+   ],
+   "total_steps": 31
+  }
+ }
+]

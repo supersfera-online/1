@@ -1,0 +1,1078 @@
+{
+ "hanoi3": {
+  "meta": {
+   "full_states": 27,
+   "full_transitions": 78,
+   "input_state_facts": 27,
+   "input_move_actions": 78,
+   "input_service_actions": 0,
+   "goal_states": 1,
+   "missing_legal_moves": 0,
+   "extra_illegal_moves": 0,
+   "goals": [
+    "h_CCC"
+   ],
+   "initial": [
+    "h_AAA"
+   ],
+   "complete": true
+  },
+  "analyze_time": {
+   "job": "hanoi3_analyze",
+   "rc": 0,
+   "seconds": 0.944658676,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:29Z"
+  },
+  "plan_time": {
+   "job": "hanoi3_plan",
+   "rc": 0,
+   "seconds": 1.017728592,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:30Z"
+  },
+  "analyze": {
+   "total_reachable": 27,
+   "unreachable_preconditions": 0,
+   "grounded_actions": 78,
+   "goal_reachable": true
+  },
+  "plan": {
+   "status": "success",
+   "total_steps": 7,
+   "moves": 7,
+   "service": 0,
+   "all_legal_chain": true,
+   "error": null,
+   "ends_in_goal": true,
+   "cost": 7,
+   "steps": [
+    "d1_AC_from_AAA",
+    "d2_AB_from_CAA",
+    "d1_CB_from_CBA",
+    "d3_AC_from_BBA",
+    "d1_BA_from_BBC",
+    "d2_BC_from_ABC",
+    "d1_AC_from_ACC"
+   ]
+  },
+  "known": [
+   7,
+   "2^n-1"
+  ],
+  "bfs_min_after_run": 7
+ },
+ "hanoi4": {
+  "meta": {
+   "full_states": 81,
+   "full_transitions": 240,
+   "input_state_facts": 81,
+   "input_move_actions": 240,
+   "input_service_actions": 0,
+   "goal_states": 1,
+   "missing_legal_moves": 0,
+   "extra_illegal_moves": 0,
+   "goals": [
+    "h_CCCC"
+   ],
+   "initial": [
+    "h_AAAA"
+   ],
+   "complete": true
+  },
+  "analyze_time": {
+   "job": "hanoi4_analyze",
+   "rc": 0,
+   "seconds": 1.05193476,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:31Z"
+  },
+  "plan_time": {
+   "job": "hanoi4_plan",
+   "rc": 0,
+   "seconds": 0.86410997,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:32Z"
+  },
+  "analyze": {
+   "total_reachable": 81,
+   "unreachable_preconditions": 0,
+   "grounded_actions": 240,
+   "goal_reachable": true
+  },
+  "plan": {
+   "status": "success",
+   "total_steps": 15,
+   "moves": 15,
+   "service": 0,
+   "all_legal_chain": true,
+   "error": null,
+   "ends_in_goal": true,
+   "cost": 15,
+   "steps": [
+    "d1_AB_from_AAAA",
+    "d2_AC_from_BAAA",
+    "d1_BC_from_BCAA",
+    "d3_AB_from_CCAA",
+    "d1_CA_from_CCBA",
+    "d2_CB_from_ACBA",
+    "d1_AB_from_ABBA",
+    "d4_AC_from_BBBA",
+    "d1_BC_from_BBBC",
+    "d2_BA_from_CBBC",
+    "d1_CA_from_CABC",
+    "d3_BC_from_AABC",
+    "d1_AB_from_AACC",
+    "d2_AC_from_BACC",
+    "d1_BC_from_BCCC"
+   ]
+  },
+  "known": [
+   15,
+   "2^n-1"
+  ],
+  "bfs_min_after_run": 15
+ },
+ "hanoi5": {
+  "meta": {
+   "full_states": 243,
+   "full_transitions": 726,
+   "input_state_facts": 243,
+   "input_move_actions": 726,
+   "input_service_actions": 0,
+   "goal_states": 1,
+   "missing_legal_moves": 0,
+   "extra_illegal_moves": 0,
+   "goals": [
+    "h_CCCCC"
+   ],
+   "initial": [
+    "h_AAAAA"
+   ],
+   "complete": true
+  },
+  "analyze_time": {
+   "job": "hanoi5_analyze",
+   "rc": 0,
+   "seconds": 0.900880913,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:33Z"
+  },
+  "plan_time": {
+   "job": "hanoi5_plan",
+   "rc": 0,
+   "seconds": 0.899961563,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:34Z"
+  },
+  "analyze": {
+   "total_reachable": 243,
+   "unreachable_preconditions": 0,
+   "grounded_actions": 726,
+   "goal_reachable": true
+  },
+  "plan": {
+   "status": "success",
+   "total_steps": 31,
+   "moves": 31,
+   "service": 0,
+   "all_legal_chain": true,
+   "error": null,
+   "ends_in_goal": true,
+   "cost": 31,
+   "steps": [
+    "d1_AC_from_AAAAA",
+    "d2_AB_from_CAAAA",
+    "d1_CB_from_CBAAA",
+    "d3_AC_from_BBAAA",
+    "d1_BA_from_BBCAA",
+    "d2_BC_from_ABCAA",
+    "d1_AC_from_ACCAA",
+    "d4_AB_from_CCCAA",
+    "d1_CB_from_CCCBA",
+    "d2_CA_from_BCCBA",
+    "d1_BA_from_BACBA",
+    "d3_CB_from_AACBA",
+    "d1_AC_from_AABBA",
+    "d2_AB_from_CABBA",
+    "d1_CB_from_CBBBA",
+    "d5_AC_from_BBBBA",
+    "d1_BA_from_BBBBC",
+    "d2_BC_from_ABBBC",
+    "d1_AC_from_ACBBC",
+    "d3_BA_from_CCBBC",
+    "d1_CB_from_CCABC",
+    "d2_CA_from_BCABC",
+    "d1_BA_from_BAABC",
+    "d4_BC_from_AAABC",
+    "d1_AC_from_AAACC",
+    "d2_AB_from_CAACC",
+    "d1_CB_from_CBACC",
+    "d3_AC_from_BBACC",
+    "d1_BA_from_BBCCC",
+    "d2_BC_from_ABCCC",
+    "d1_AC_from_ACCCC"
+   ]
+  },
+  "known": [
+   31,
+   "2^n-1"
+  ],
+  "bfs_min_after_run": 31
+ },
+ "hanoi6": {
+  "meta": {
+   "full_states": 729,
+   "full_transitions": 2184,
+   "input_state_facts": 729,
+   "input_move_actions": 2184,
+   "input_service_actions": 0,
+   "goal_states": 1,
+   "missing_legal_moves": 0,
+   "extra_illegal_moves": 0,
+   "goals": [
+    "h_CCCCCC"
+   ],
+   "initial": [
+    "h_AAAAAA"
+   ],
+   "complete": true
+  },
+  "analyze_time": {
+   "job": "hanoi6_analyze",
+   "rc": 0,
+   "seconds": 0.938755942,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:35Z"
+  },
+  "plan_time": {
+   "job": "hanoi6_plan",
+   "rc": 0,
+   "seconds": 1.027291207,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:36Z"
+  },
+  "analyze": {
+   "total_reachable": 729,
+   "unreachable_preconditions": 0,
+   "grounded_actions": 2184,
+   "goal_reachable": true
+  },
+  "plan": {
+   "status": "success",
+   "total_steps": 63,
+   "moves": 63,
+   "service": 0,
+   "all_legal_chain": true,
+   "error": null,
+   "ends_in_goal": true,
+   "cost": 63,
+   "steps": [
+    "d1_AB_from_AAAAAA",
+    "d2_AC_from_BAAAAA",
+    "d1_BC_from_BCAAAA",
+    "d3_AB_from_CCAAAA",
+    "d1_CA_from_CCBAAA",
+    "...",
+    "d1_AB_from_AACCCC",
+    "d2_AC_from_BACCCC",
+    "d1_BC_from_BCCCCC"
+   ]
+  },
+  "known": [
+   63,
+   "2^n-1"
+  ],
+  "bfs_min_after_run": 63
+ },
+ "hanoi7": {
+  "meta": {
+   "full_states": 2187,
+   "full_transitions": 6558,
+   "input_state_facts": 2187,
+   "input_move_actions": 6558,
+   "input_service_actions": 0,
+   "goal_states": 1,
+   "missing_legal_moves": 0,
+   "extra_illegal_moves": 0,
+   "goals": [
+    "h_CCCCCCC"
+   ],
+   "initial": [
+    "h_AAAAAAA"
+   ],
+   "complete": true
+  },
+  "analyze_time": {
+   "job": "hanoi7_analyze",
+   "rc": 0,
+   "seconds": 0.87325465,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:37Z"
+  },
+  "plan_time": {
+   "job": "hanoi7_plan",
+   "rc": 0,
+   "seconds": 1.338304157,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:38Z"
+  },
+  "analyze": {
+   "total_reachable": 2187,
+   "unreachable_preconditions": 0,
+   "grounded_actions": 6558,
+   "goal_reachable": true
+  },
+  "plan": {
+   "status": "success",
+   "total_steps": 127,
+   "moves": 127,
+   "service": 0,
+   "all_legal_chain": true,
+   "error": null,
+   "ends_in_goal": true,
+   "cost": 127,
+   "steps": [
+    "d1_AC_from_AAAAAAA",
+    "d2_AB_from_CAAAAAA",
+    "d1_CB_from_CBAAAAA",
+    "d3_AC_from_BBAAAAA",
+    "d1_BA_from_BBCAAAA",
+    "...",
+    "d1_BA_from_BBCCCCC",
+    "d2_BC_from_ABCCCCC",
+    "d1_AC_from_ACCCCCC"
+   ]
+  },
+  "known": [
+   127,
+   "2^n-1"
+  ],
+  "bfs_min_after_run": 127
+ },
+ "hanoi8": {
+  "meta": {
+   "full_states": 6561,
+   "full_transitions": 19680,
+   "input_state_facts": 6561,
+   "input_move_actions": 19680,
+   "input_service_actions": 0,
+   "goal_states": 1,
+   "missing_legal_moves": 0,
+   "extra_illegal_moves": 0,
+   "goals": [
+    "h_CCCCCCCC"
+   ],
+   "initial": [
+    "h_AAAAAAAA"
+   ],
+   "complete": true
+  },
+  "analyze_time": {
+   "job": "hanoi8_analyze",
+   "rc": 0,
+   "seconds": 0.939963124,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:39Z"
+  },
+  "plan_time": {
+   "job": "hanoi8_plan",
+   "rc": 0,
+   "seconds": 5.039099983,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:40Z"
+  },
+  "analyze": {
+   "total_reachable": 6561,
+   "unreachable_preconditions": 0,
+   "grounded_actions": 19680,
+   "goal_reachable": true
+  },
+  "plan": {
+   "status": "success",
+   "total_steps": 255,
+   "moves": 255,
+   "service": 0,
+   "all_legal_chain": true,
+   "error": null,
+   "ends_in_goal": true,
+   "cost": 255,
+   "steps": [
+    "d1_AB_from_AAAAAAAA",
+    "d2_AC_from_BAAAAAAA",
+    "d1_BC_from_BCAAAAAA",
+    "d3_AB_from_CCAAAAAA",
+    "d1_CA_from_CCBAAAAA",
+    "...",
+    "d1_AB_from_AACCCCCC",
+    "d2_AC_from_BACCCCCC",
+    "d1_BC_from_BCCCCCCC"
+   ]
+  },
+  "known": [
+   255,
+   "2^n-1"
+  ],
+  "bfs_min_after_run": 255
+ },
+ "hanoi9": {
+  "meta": {
+   "full_states": 19683,
+   "full_transitions": 59046,
+   "input_state_facts": 19683,
+   "input_move_actions": 59046,
+   "input_service_actions": 0,
+   "goal_states": 1,
+   "missing_legal_moves": 0,
+   "extra_illegal_moves": 0,
+   "goals": [
+    "h_CCCCCCCCC"
+   ],
+   "initial": [
+    "h_AAAAAAAAA"
+   ],
+   "complete": true
+  },
+  "analyze_time": {
+   "job": "hanoi9_analyze",
+   "rc": 0,
+   "seconds": 1.35767984,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:57Z"
+  },
+  "plan_time": {
+   "job": "hanoi9_plan",
+   "rc": 0,
+   "seconds": 68.003549037,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:59Z"
+  },
+  "analyze": {
+   "total_reachable": 19683,
+   "unreachable_preconditions": 0,
+   "grounded_actions": 59046,
+   "goal_reachable": true
+  },
+  "plan": {
+   "status": "success",
+   "total_steps": 511,
+   "moves": 511,
+   "service": 0,
+   "all_legal_chain": true,
+   "error": null,
+   "ends_in_goal": true,
+   "cost": 511,
+   "steps": [
+    "d1_AC_from_AAAAAAAAA",
+    "d2_AB_from_CAAAAAAAA",
+    "d1_CB_from_CBAAAAAAA",
+    "d3_AC_from_BBAAAAAAA",
+    "d1_BA_from_BBCAAAAAA",
+    "...",
+    "d1_BA_from_BBCCCCCCC",
+    "d2_BC_from_ABCCCCCCC",
+    "d1_AC_from_ACCCCCCCC"
+   ]
+  },
+  "known": [
+   511,
+   "2^n-1"
+  ],
+  "bfs_min_after_run": 511
+ },
+ "frogs": {
+  "meta": {
+   "full_states": 72,
+   "full_transitions": 88,
+   "input_state_facts": 72,
+   "input_move_actions": 88,
+   "input_service_actions": 0,
+   "goal_states": 1,
+   "missing_legal_moves": 0,
+   "extra_illegal_moves": 0,
+   "goals": [
+    "f_RRR_LLL"
+   ],
+   "initial": [
+    "f_LLL_RRR"
+   ],
+   "complete": true
+  },
+  "analyze_time": {
+   "job": "frogs_analyze",
+   "rc": 0,
+   "seconds": 0.882975646,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:45Z"
+  },
+  "plan_time": {
+   "job": "frogs_plan",
+   "rc": 0,
+   "seconds": 0.833540407,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:46Z"
+  },
+  "analyze": {
+   "total_reachable": 72,
+   "unreachable_preconditions": 0,
+   "grounded_actions": 88,
+   "goal_reachable": true
+  },
+  "plan": {
+   "status": "success",
+   "total_steps": 15,
+   "moves": 15,
+   "service": 0,
+   "all_legal_chain": true,
+   "error": null,
+   "ends_in_goal": true,
+   "cost": 15,
+   "steps": [
+    "L2_slide_from_LLL_RRR",
+    "R4_jump_from_LL_LRRR",
+    "R5_slide_from_LLRL_RR",
+    "L3_jump_from_LLRLR_R",
+    "L1_jump_from_LLR_RLR",
+    "L0_slide_from_L_RLRLR",
+    "R2_jump_from__LRLRLR",
+    "R4_jump_from_RL_LRLR",
+    "R6_jump_from_RLRL_LR",
+    "L5_slide_from_RLRLRL_",
+    "L3_jump_from_RLRLR_L",
+    "L1_jump_from_RLR_RLL",
+    "R2_slide_from_R_RLRLL",
+    "R4_jump_from_RR_LRLL",
+    "L3_slide_from_RRRL_LL"
+   ]
+  },
+  "known": [
+   15,
+   "классика: n(n+2)=15 при n=3"
+  ],
+  "bfs_min_after_run": 15
+ },
+ "wgc": {
+  "meta": {
+   "full_states": 10,
+   "full_transitions": 20,
+   "input_state_facts": 10,
+   "input_move_actions": 20,
+   "input_service_actions": 0,
+   "goal_states": 1,
+   "missing_legal_moves": 0,
+   "extra_illegal_moves": 0,
+   "goals": [
+    "w_1111"
+   ],
+   "initial": [
+    "w_0000"
+   ],
+   "complete": true
+  },
+  "analyze_time": {
+   "job": "wgc_analyze",
+   "rc": 0,
+   "seconds": 0.824667806,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:47Z"
+  },
+  "plan_time": {
+   "job": "wgc_plan",
+   "rc": 0,
+   "seconds": 0.830183585,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:48Z"
+  },
+  "analyze": {
+   "total_reachable": 10,
+   "unreachable_preconditions": 0,
+   "grounded_actions": 20,
+   "goal_reachable": true
+  },
+  "plan": {
+   "status": "success",
+   "total_steps": 7,
+   "moves": 7,
+   "service": 0,
+   "all_legal_chain": true,
+   "error": null,
+   "ends_in_goal": true,
+   "cost": 7,
+   "steps": [
+    "cross_goat_from_0000",
+    "cross_alone_from_1010",
+    "cross_wolf_from_0010",
+    "cross_goat_from_1110",
+    "cross_cabbage_from_0100",
+    "cross_alone_from_1101",
+    "cross_goat_from_0101"
+   ]
+  },
+  "known": [
+   7,
+   "классика"
+  ],
+  "bfs_min_after_run": 7
+ },
+ "missionaries": {
+  "meta": {
+   "full_states": 16,
+   "full_transitions": 34,
+   "input_state_facts": 16,
+   "input_move_actions": 34,
+   "input_service_actions": 0,
+   "goal_states": 1,
+   "missing_legal_moves": 0,
+   "extra_illegal_moves": 0,
+   "goals": [
+    "mc_001"
+   ],
+   "initial": [
+    "mc_330"
+   ],
+   "complete": true
+  },
+  "analyze_time": {
+   "job": "missionaries_analyze",
+   "rc": 0,
+   "seconds": 0.878060473,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:49Z"
+  },
+  "plan_time": {
+   "job": "missionaries_plan",
+   "rc": 0,
+   "seconds": 0.930694738,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:50Z"
+  },
+  "analyze": {
+   "total_reachable": 16,
+   "unreachable_preconditions": 0,
+   "grounded_actions": 34,
+   "goal_reachable": true
+  },
+  "plan": {
+   "status": "success",
+   "total_steps": 11,
+   "moves": 11,
+   "service": 0,
+   "all_legal_chain": true,
+   "error": null,
+   "ends_in_goal": true,
+   "cost": 11,
+   "steps": [
+    "boat_0m2c_from_330",
+    "boat_0m1c_from_311",
+    "boat_0m2c_from_320",
+    "boat_0m1c_from_301",
+    "boat_2m0c_from_310",
+    "boat_1m1c_from_111",
+    "boat_2m0c_from_220",
+    "boat_0m1c_from_021",
+    "boat_0m2c_from_030",
+    "boat_0m1c_from_011",
+    "boat_0m2c_from_020"
+   ]
+  },
+  "known": [
+   11,
+   "классика"
+  ],
+  "bfs_min_after_run": 11
+ },
+ "jugs": {
+  "meta": {
+   "full_states": 16,
+   "full_transitions": 58,
+   "input_state_facts": 16,
+   "input_move_actions": 58,
+   "input_service_actions": 2,
+   "goal_states": 2,
+   "missing_legal_moves": 0,
+   "extra_illegal_moves": 0,
+   "goals": [
+    "goal_4_in_5"
+   ],
+   "initial": [
+    "j_0-0"
+   ],
+   "complete": true
+  },
+  "analyze_time": {
+   "job": "jugs_analyze",
+   "rc": 0,
+   "seconds": 0.831596387,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:50Z"
+  },
+  "plan_time": {
+   "job": "jugs_plan",
+   "rc": 0,
+   "seconds": 0.827006849,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:51Z"
+  },
+  "analyze": {
+   "total_reachable": 17,
+   "unreachable_preconditions": 0,
+   "grounded_actions": 60,
+   "goal_reachable": true
+  },
+  "plan": {
+   "status": "success",
+   "total_steps": 7,
+   "moves": 6,
+   "service": 1,
+   "all_legal_chain": true,
+   "error": null,
+   "ends_in_goal": true,
+   "cost": 6,
+   "steps": [
+    "fillB_from_0-0",
+    "pourBA_from_0-5",
+    "emptyA_from_3-2",
+    "pourBA_from_0-2",
+    "fillB_from_2-0",
+    "pourBA_from_2-5",
+    "done_at_3-4"
+   ]
+  },
+  "known": [
+   6,
+   "классика: 4 л в 5-литровом за 6 действий"
+  ],
+  "bfs_min_after_run": 6
+ },
+ "monkey": {
+  "meta": {
+   "full_states": 24,
+   "full_transitions": 61,
+   "input_state_facts": 24,
+   "input_move_actions": 61,
+   "input_service_actions": 12,
+   "goal_states": 12,
+   "missing_legal_moves": 0,
+   "extra_illegal_moves": 0,
+   "goals": [
+    "has_bananas"
+   ],
+   "initial": [
+    "mk_AC00"
+   ],
+   "complete": true
+  },
+  "analyze_time": {
+   "job": "monkey_analyze",
+   "rc": 0,
+   "seconds": 0.830607788,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:52Z"
+  },
+  "plan_time": {
+   "job": "monkey_plan",
+   "rc": 0,
+   "seconds": 0.842257408,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:53Z"
+  },
+  "analyze": {
+   "total_reachable": 25,
+   "unreachable_preconditions": 0,
+   "grounded_actions": 73,
+   "goal_reachable": true
+  },
+  "plan": {
+   "status": "success",
+   "total_steps": 5,
+   "moves": 4,
+   "service": 1,
+   "all_legal_chain": true,
+   "error": null,
+   "ends_in_goal": true,
+   "cost": 4,
+   "steps": [
+    "go_AC_from_AC00",
+    "push_CB_from_CC00",
+    "climb_up_from_BB00",
+    "grasp_from_BB10",
+    "done_at_BB11"
+   ]
+  },
+  "known": [
+   4,
+   "классика: go, push, climb, grasp"
+  ],
+  "bfs_min_after_run": 4
+ },
+ "grid4": {
+  "meta": {
+   "full_states": 16,
+   "full_transitions": 48,
+   "input_state_facts": 16,
+   "input_move_actions": 48,
+   "input_service_actions": 0,
+   "goal_states": 1,
+   "missing_legal_moves": 0,
+   "extra_illegal_moves": 0,
+   "goals": [
+    "g_33"
+   ],
+   "initial": [
+    "g_00"
+   ],
+   "complete": true
+  },
+  "analyze_time": {
+   "job": "grid4_analyze",
+   "rc": 0,
+   "seconds": 0.839238954,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:54Z"
+  },
+  "plan_time": {
+   "job": "grid4_plan",
+   "rc": 0,
+   "seconds": 0.932888992,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:55Z"
+  },
+  "analyze": {
+   "total_reachable": 16,
+   "unreachable_preconditions": 0,
+   "grounded_actions": 48,
+   "goal_reachable": true
+  },
+  "plan": {
+   "status": "success",
+   "total_steps": 6,
+   "moves": 6,
+   "service": 0,
+   "all_legal_chain": true,
+   "error": null,
+   "ends_in_goal": true,
+   "cost": 6,
+   "steps": [
+    "right_from_00",
+    "right_from_01",
+    "right_from_02",
+    "down_from_03",
+    "down_from_13",
+    "down_from_23"
+   ]
+  },
+  "known": [
+   6,
+   "манхэттенское расстояние 3+3"
+  ],
+  "bfs_min_after_run": 6
+ },
+ "puzzle_easy": {
+  "meta": {
+   "full_states": 181440,
+   "full_transitions": 483840,
+   "input_state_facts": 181440,
+   "input_move_actions": 483840,
+   "input_service_actions": 0,
+   "goal_states": 1,
+   "missing_legal_moves": 0,
+   "extra_illegal_moves": 0,
+   "goals": [
+    "p_123456780"
+   ],
+   "initial": [
+    "p_123406758"
+   ],
+   "complete": true
+  },
+  "analyze_time": {
+   "job": "puzzle_easy_analyze",
+   "rc": 0,
+   "seconds": 6.033884022,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:29Z"
+  },
+  "plan_time": {
+   "job": "puzzle_easy_plan",
+   "rc": 0,
+   "seconds": 7.843596028,
+   "timeout": 7200,
+   "started": "2026-12-15T21:28:29Z"
+  },
+  "analyze": {
+   "total_reachable": 181440,
+   "unreachable_preconditions": 0,
+   "grounded_actions": 483840,
+   "goal_reachable": true
+  },
+  "plan": {
+   "status": "success",
+   "total_steps": 2,
+   "moves": 2,
+   "service": 0,
+   "all_legal_chain": true,
+   "error": null,
+   "ends_in_goal": true,
+   "cost": 2,
+   "steps": [
+    "D_from_123406758",
+    "R_from_123456708"
+   ]
+  },
+  "known": [
+   null,
+   "известного табличного значения нет, сверка с BFS после запуска"
+  ],
+  "bfs_min_after_run": 2
+ },
+ "puzzle_hard": {
+  "meta": {
+   "full_states": 181440,
+   "full_transitions": 483840,
+   "input_state_facts": 181440,
+   "input_move_actions": 483840,
+   "input_service_actions": 0,
+   "goal_states": 1,
+   "missing_legal_moves": 0,
+   "extra_illegal_moves": 0,
+   "goals": [
+    "p_123456780"
+   ],
+   "initial": [
+    "p_867254301"
+   ],
+   "complete": true
+  },
+  "analyze_time": {
+   "job": "puzzle_hard_analyze",
+   "rc": 0,
+   "seconds": 6.038862098,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:29Z"
+  },
+  "plan_time": {
+   "job": "puzzle_hard_plan",
+   "rc": 0,
+   "seconds": 5824.896505527,
+   "timeout": 7200,
+   "started": "2026-12-15T21:28:29Z"
+  },
+  "analyze": {
+   "total_reachable": 181440,
+   "unreachable_preconditions": 0,
+   "grounded_actions": 483840,
+   "goal_reachable": true
+  },
+  "plan": {
+   "status": "success",
+   "total_steps": 31,
+   "moves": 31,
+   "service": 0,
+   "all_legal_chain": true,
+   "error": null,
+   "ends_in_goal": true,
+   "cost": 31,
+   "steps": [
+    "U_from_867254301",
+    "U_from_867204351",
+    "R_from_807264351",
+    "D_from_870264351",
+    "L_from_874260351",
+    "L_from_874206351",
+    "D_from_874026351",
+    "R_from_874326051",
+    "R_from_874326501",
+    "U_from_874326510",
+    "L_from_874320516",
+    "L_from_874302516",
+    "U_from_874032516",
+    "R_from_074832516",
+    "R_from_704832516",
+    "D_from_740832516",
+    "L_from_742830516",
+    "D_from_742803516",
+    "L_from_742813506",
+    "U_from_742813056",
+    "U_from_742013856",
+    "R_from_042713856",
+    "D_from_402713856",
+    "D_from_412703856",
+    "L_from_412753806",
+    "U_from_412753086",
+    "U_from_412053786",
+    "R_from_012453786",
+    "R_from_102453786",
+    "D_from_120453786",
+    "D_from_123450786"
+   ]
+  },
+  "known": [
+   31,
+   "известный максимум расстояния 8-puzzle для 867254301"
+  ],
+  "bfs_min_after_run": 31
+ },
+ "bridge": {
+  "meta": {
+   "full_states": 30,
+   "full_transitions": 112,
+   "input_state_facts": 30,
+   "input_move_actions": 112,
+   "input_service_actions": 1,
+   "goal_states": 1,
+   "missing_legal_moves": 0,
+   "extra_illegal_moves": 0,
+   "goals": [
+    "all_crossed"
+   ],
+   "initial": [
+    "b_abcd|L"
+   ],
+   "complete": true
+  },
+  "analyze_time": {
+   "job": "bridge_analyze",
+   "rc": 0,
+   "seconds": 0.944915517,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:56Z"
+  },
+  "plan_time": {
+   "job": "bridge_plan",
+   "rc": 0,
+   "seconds": 0.869552945,
+   "timeout": 1800,
+   "started": "2026-12-15T21:28:57Z"
+  },
+  "analyze": {
+   "total_reachable": 31,
+   "unreachable_preconditions": 0,
+   "grounded_actions": 113,
+   "goal_reachable": true
+  },
+  "plan": {
+   "status": "success",
+   "total_steps": 6,
+   "moves": 5,
+   "service": 1,
+   "all_legal_chain": true,
+   "error": null,
+   "ends_in_goal": true,
+   "cost": 19,
+   "steps": [
+    "cross_ad_10min_from_abcd|L",
+    "cross_a_1min_from_bc|R",
+    "cross_ac_5min_from_abc|L",
+    "cross_a_1min_from_b|R",
+    "cross_ab_2min_from_ab|L",
+    "done_at_|R"
+   ]
+  },
+  "known": [
+   5,
+   "5 переходов; минимум по минутам 17"
+  ],
+  "bfs_min_after_run": 5,
+  "dijkstra_min_minutes_after_run": 17
+ }
+}
