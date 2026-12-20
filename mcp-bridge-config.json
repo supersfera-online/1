@@ -1,6 +1,7 @@
 {
-  "command": "/home/slava/supersphere-mcp/.venv/bin/python",
-  "args": [
-    "/home/slava/supersphere-mcp/server.py"
-  ]
+  "type": "remote",
+  "url": "https://73.170.136.186/mcp",
+  "headers": {
+    "Authorization": "Bearer YOUR_TOKEN"
+  }
 }
