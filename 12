@@ -1,0 +1,262 @@
+import json, sys, types
+
+class FastMCP:
+    def __init__(self, *a, **k): pass
+    def tool(self, *a, **k): return lambda f: f
+    def run(self, *a, **k): pass
+
+sys.modules['fastmcp'] = types.SimpleNamespace(FastMCP=FastMCP)
+
+code = """
+import heapq
+import json
+import os
+from typing import Any
+
+from fastmcp import FastMCP
+
+mcp = FastMCP("supersphere_mcp")
+
+
+class InformationRemnant:
+    def __init__(
+        self,
+        name: str,
+        preconditions: list[str],
+        effects: list[str],
+        complexity: float = 1,
+    ):
+        self.name = name
+        self.pre = set(preconditions)
+        self.eff = set(effects)
+        self.mass = complexity
+
+
+class SupersphereEngine:
+    def __init__(self, remnants: list[InformationRemnant]):
+        self.remnants = remnants
+        self.c = 1
+
+    def get_entropic_pressure(
+        self, goals: set[str], initial_state: set[str]
+    ) -> int:
+        return len(goals - initial_state)
+
+    def evolve(
+        self, target_information: list[str], vacuum_state: list[str]
+    ) -> list[str] | None:
+        target_info = set(target_information)
+        initial_symmetry = set(vacuum_state)
+
+        chaos_frontier: list[tuple[float, float, list[str], set[str]]] = []
+        initial_pressure = self.get_entropic_pressure(
+            target_info, initial_symmetry
+        )
+        heapq.heappush(
+            chaos_frontier, (initial_pressure, 0, [], target_info)
+        )
+
+        seen_symmetries: set[tuple[str, ...]] = set()
+
+        while chaos_frontier:
+            pressure, time_elapsed, current_structure, current_goals = (
+                heapq.heappop(chaos_frontier)
+            )
+
+            if not current_goals or current_goals.issubset(initial_symmetry):
+                return current_structure[::-1]
+
+            state_signature = tuple(sorted(current_goals))
+            if state_signature in seen_symmetries:
+                continue
+            seen_symmetries.add(state_signature)
+
+            for action in self.remnants:
+                if action.eff & current_goals:
+                    next_goals = (current_goals - action.eff) | action.pre
+                    next_goals -= initial_symmetry
+
+                    new_time = time_elapsed + self.c
+                    new_pressure = (
+                        self.get_entropic_pressure(
+                            next_goals, initial_symmetry
+                        )
+                        + new_time / max(action.mass, 0.1)
+                    )
+
+                    heapq.heappush(
+                        chaos_frontier,
+                        (
+                            new_pressure,
+                            new_time,
+                            current_structure + [action.name],
+                            next_goals,
+                        ),
+                    )
+
+        return None
+
+
+@mcp.tool(
+    name="supersphere_plan",
+    annotations={
+        "title": "SupersphereEngine Backward-Chaining Planner",
+        "readOnlyHint": True,
+        "destructiveHint": False,
+        "idempotentHint": True,
+        "openWorldHint": False,
+    },
+)
+def supersphere_plan(
+    actions: list[dict[str, Any]],
+    goals: list[str],
+    initial_state: list[str] | None = None,
+) -> str:
+    if initial_state is None:
+        initial_state = []
+
+    remnants = [
+        InformationRemnant(
+            name=a["name"],
+            preconditions=a.get("preconditions", []),
+            effects=a.get("effects", []),
+            complexity=a.get("complexity", 1),
+        )
+        for a in actions
+    ]
+
+    engine = SupersphereEngine(remnants)
+    plan = engine.evolve(goals, initial_state)
+
+    if plan:
+        return json.dumps(
+            {
+                "status": "success",
+                "steps": [
+                    {"era": i + 1, "action": step}
+                    for i, step in enumerate(plan)
+                ],
+                "total_steps": len(plan),
+            },
+            indent=2,
+        )
+
+    return json.dumps({"status": "failure", "reason": "no plan found"})
+
+
+@mcp.tool(
+    name="supersphere_analyze_domain",
+    annotations={
+        "title": "Analyze Domain Reachability",
+        "readOnlyHint": True,
+        "destructiveHint": False,
+        "idempotentHint": True,
+        "openWorldHint": False,
+    },
+)
+def supersphere_analyze_domain(
+    actions: list[dict[str, Any]],
+    initial_state: list[str] | None = None,
+) -> str:
+    if initial_state is None:
+        initial_state = []
+
+    state = set(initial_state)
+    all_effects: set[str] = set()
+    all_preconditions: set[str] = set()
+
+    for a in actions:
+        all_effects.update(a.get("effects", []))
+        all_preconditions.update(a.get("preconditions", []))
+
+    changed = True
+    while changed:
+        changed = False
+        for a in actions:
+            pre = set(a.get("preconditions", []))
+            eff = set(a.get("effects", []))
+            if pre.issubset(state) and not eff.issubset(state):
+                state.update(eff)
+                changed = True
+
+    unreachable = all_preconditions - state - all_effects
+
+    return json.dumps(
+        {
+            "reachable_facts": sorted(state),
+            "total_reachable": len(state),
+            "unreachable_preconditions": sorted(unreachable),
+            "grounded_actions": len(
+                [
+                    a
+                    for a in actions
+                    if set(a.get("preconditions", [])).issubset(state)
+                ]
+            ),
+        },
+        indent=2,
+    )
+"""
+
+ns = {'__name__': 'supersphere_server'}
+exec(compile(code, 'server.py', 'exec'), ns)
+plan_fn = lambda acts, goal, start: json.loads(ns['supersphere_plan'](acts, [goal], start))
+analyze_fn = lambda acts, start: json.loads(ns['supersphere_analyze_domain'](acts, start))
+
+# Verified facts from 2024-2026 literature
+facts = [
+    "henzinger_pyne_ragavan_2026_matching_vector_tree_eval",
+    "morrison_sheffield_williams_2026_catalytic_dft_fmm_speedup",
+    "cook_mertz_2024_roots_of_unity_interpolation",
+    "buhrman_2014_catalytic_tape_xor_reversibility",
+    "appendix_a_2026_no_decoding_poly_in_composite_char_m"
+]
+
+goal = "catalytic_tape_restores_without_exponential_overhead"
+
+actions = [
+    {
+        "name": "map_tree_eval_to_mv_pir_queries",
+        "preconditions": ["henzinger_pyne_ragavan_2026_matching_vector_tree_eval"],
+        "effects": ["constant_sparsity_decoder_over_composite_modulus"]
+    },
+    {
+        "name": "batch_2_to_k_witnesses_via_catalytic_dft",
+        "preconditions": ["morrison_sheffield_williams_2026_catalytic_dft_fmm_speedup"],
+        "effects": ["subquadratic_fft_evaluation_on_catalytic_tape"]
+    },
+    {
+        "name": "use_roots_of_unity_for_zero_sum_cancellation",
+        "preconditions": ["cook_mertz_2024_roots_of_unity_interpolation"],
+        "effects": ["clean_register_restoration_over_prime_fields"]
+    },
+    {
+        "name": "attempt_composite_modulus_interpolation_cancellation",
+        "preconditions": ["constant_sparsity_decoder_over_composite_modulus", "clean_register_restoration_over_prime_fields"],
+        "effects": ["composite_modulus_zero_sum_cancellation"]
+    },
+    {
+        "name": "bridge_composite_cancellation_and_catalytic_fft",
+        "preconditions": ["composite_modulus_zero_sum_cancellation", "subquadratic_fft_evaluation_on_catalytic_tape", "mv_decoder_supports_2_to_k_linearity"],
+        "effects": ["catalytic_tape_restores_without_exponential_overhead"]
+    },
+    {
+        "name": "alternative_grolmusz_mv_family_superpoly_bound",
+        "preconditions": ["henzinger_pyne_ragavan_2026_matching_vector_tree_eval", "uniform_subpoly_matching_vectors_exist"],
+        "effects": ["catalytic_tape_restores_without_exponential_overhead"]
+    }
+]
+
+base_plan = plan_fn(actions, goal, facts)
+domain_analysis = analyze_fn(actions, facts)
+
+hypotheses = domain_analysis["unreachable_preconditions"]
+hyp_results = {}
+for h in hypotheses:
+    hyp_results[h] = plan_fn(actions, goal, facts + [h])
+
+print(json.dumps({
+    "base_plan": base_plan,
+    "domain_analysis": domain_analysis,
+    "hypothesis_tests": hyp_results
+}, indent=2))
